@@ -1,2 +1,2 @@
 please visit this,
-[home](http://www.chinadaily.com.cn/hqpl/index.html) first.
+[home](https://github.com/SUZY1214/test-gitbook.wiki.git) first.
